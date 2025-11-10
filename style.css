@@ -1,0 +1,21 @@
+body{
+  background-color: black;
+  background-image: url(header.jpg);
+  background-size:cover;
+}
+h1{
+  color:white;
+  background-color: black;
+   margin-top:260px;
+   text-align: center;
+}
+img{
+  margin-bottom: auto;
+}
+.btn{
+  position:fixed;
+  bottom: 1px;
+  margin-left: 600px;
+  background-color: orange;
+  border-radius: 600px;
+}
